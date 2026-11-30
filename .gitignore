@@ -13,3 +13,6 @@ target/
 ### OS ###
 Thumbs.db
 .DS_Store
+
+dockerhubtoken
+SONAR-TOKEN
