@@ -14,5 +14,6 @@ target/
 Thumbs.db
 .DS_Store
 
-dockerhubtoken
+### Secrets ###
 SONAR-TOKEN
+dockerhubtokken
